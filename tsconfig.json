@@ -9,5 +9,5 @@
     "noEmit": true,
     "skipLibCheck": true
   },
-  "include": ["preview/*.ts"]
+  "include": ["preview/**/*.ts"]
 }

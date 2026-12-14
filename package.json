@@ -2,13 +2,16 @@
   "name": "got-workspace",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.12" },
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
     "setup": "python3 -m venv .venv && npm ci",
     "dev": "vite",
-    "check": "tsc --noEmit && node --check examples/hello.js && python3 -m py_compile examples/hello.py",
+    "check": "tsc --noEmit && node --check examples/hello.js && python3 -m py_compile examples/hello.py examples/chongqing.py",
     "build": "tsc --noEmit && vite build",
-    "format": "prettier --write preview/index.html preview/main.ts preview/style.css examples/hello.js vite.config.mjs"
+    "format": "prettier --write preview/index.html preview/main.ts preview/style.css examples/hello.js vite.config.mjs preview/chongqing/index.html preview/chongqing/main.ts preview/chongqing/style.css",
+    "demo": "python3 examples/chongqing.py && vite --mode demo"
   },
   "devDependencies": {
     "dompurify": "3.5.1",

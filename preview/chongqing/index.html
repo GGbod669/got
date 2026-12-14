@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>山城漫游 · 重庆路线手账</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 44 30" width="39" aria-hidden="true">
+          <path
+            fill="none"
+            stroke="currentColor"
+            stroke-width="4.5"
+            stroke-linejoin="round"
+            d="m2 24 12-19 8 13 6-9 13 16H9"
+          />
+        </svg>
+        山城漫游
+      </div>
+      <a href="#route">我的路线 <span id="count"></span> ↓</a>
+    </header>
+    <main>
+      <div class="hero">
+        <div id="art" aria-hidden="true"></div>
+        <div class="intro">
+          <small>CHONGQING &nbsp; / &nbsp; 城市散步指南</small>
+          <h1>重庆，慢慢逛<span>。</span></h1>
+          <p>搭一趟索道，走几段石阶，等一江灯火。</p>
+        </div>
+      </div>
+      <div class="columns">
+        <section aria-labelledby="explore">
+          <h2 id="explore">想去哪儿？</h2>
+          <nav aria-label="按主题筛选"></nav>
+          <ul id="places"></ul>
+        </section>
+        <section id="route" aria-label="我的路线">
+          <div class="top">
+            <h2>我的路线</h2>
+            <button id="reset">恢复推荐</button>
+          </div>
+          <p id="total" aria-live="polite"></p>
+          <ol></ol>
+          <p id="empty" hidden>点击地点旁的加号，把它加入路线。</p>
+          <button id="save">下载路线清单 <span>↓</span></button>
+          <p class="note">停留时长仅供参考，不含交通和排队时间。</p>
+        </section>
+      </div>
+    </main>
+    <footer>CHONGQING &nbsp; · &nbsp; 29°33′ N &nbsp; 106°33′ E</footer>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

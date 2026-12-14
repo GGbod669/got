@@ -2,6 +2,10 @@
 
 这是一个 Markdown 文件的实时预览。修改 `preview/start.md` 并保存，页面会自动更新。
 
+## 试试示例
+
+点击右上角的「山城漫游 ↗」，选几个重庆景点，调整顺序后下载路线。你可以在 `examples/chongqing.py` 修改景点信息，再运行 `python3 examples/chongqing.py` 更新页面。
+
 ## 预览文件
 
 点击右上角的 **打开文件**，也可以一次拖入多个文件。选择文件名切换内容。支持 Markdown、HTML、JSON、代码、图片、PDF 和浏览器支持的音视频。

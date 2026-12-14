@@ -12,6 +12,31 @@
 
 Codespaces 的用量计入所选账户。用完后可在 Codespaces 列表中停止环境。只需要查看和修改代码时，也可直接使用 [github.dev](https://github.dev/GGbod669/got)。
 
+## 试一试「山城漫游」
+
+运行 `npm run dev` 后，点击首页的「山城漫游 ↗」，也可以直接打开预览地址下的 `/chongqing/`。先选一个主题，点击加号添加地点，再用箭头调整路线，最后下载文本清单。你的选择保存在当前浏览器中。
+
+- **改数据**。打开 [examples/chongqing.py](examples/chongqing.py)，把李子坝的停留时间从 30 改成 45，再运行 `python3 examples/chongqing.py`。点击「恢复推荐」，三站的总时长会从 2 小时 45 分钟变为 3 小时。
+- **改页面**。[preview/chongqing/main.ts](preview/chongqing/main.ts) 读取 Python 生成的 JSON，处理筛选、排序和下载。编辑同目录的 `style.css` 可以修改样式。
+- **只开示例**。如果没有运行其他预览服务，可以运行 `npm run demo`。它会重新生成数据，在 3000 端口直接显示路线页。
+
+## 在 Codex 云环境中使用
+
+把仓库设为 `GGbod669/got`，HTTP 预览端口设为 `3000`。安装脚本可以填写以下内容，兼容从仓库根目录或工作区启动。
+
+```bash
+if [ -f scripts/setup.sh ]; then
+  bash scripts/setup.sh
+else
+  bash /workspace/got/scripts/setup.sh
+fi
+```
+
+启动技能可选用 [start-got](.agents/skills/start-got/SKILL.md)。如果配置面板提供的是文字输入框，可以直接填入以下指令。
+
+> 在 got 仓库根目录检查 3000 端口。若本项目已启动，复用现有服务。若端口空闲，在持续运行的终端中执行 `bash scripts/start.sh`。验证根路径和 `/chongqing/` 后提供两个 HTTP 预览链接。如果其他项目占用该端口，保留原服务并报告冲突。
+
+
 ## 预览文件
 
 | 需求 | 操作 |

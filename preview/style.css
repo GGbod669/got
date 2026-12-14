@@ -264,3 +264,31 @@ video {
     height: calc(100dvh - 195px);
   }
 }
+
+header .demo {
+  margin-left: auto;
+  color: var(--blue);
+  font-size: 14px;
+  text-decoration: none;
+}
+header .demo:hover {
+  text-decoration: underline;
+}
+header #add {
+  margin-left: 4px;
+}
+@media (max-width: 460px) {
+  header {
+    font-size: 0;
+    gap: 6px;
+  }
+  header .slash {
+    display: none;
+  }
+  header #add {
+    padding: 7px 10px;
+  }
+  header a.demo {
+    font-size: 13px;
+  }
+}

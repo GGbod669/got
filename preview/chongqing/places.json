@@ -1,0 +1,44 @@
+[
+  {
+    "id": "liziba",
+    "name": "李子坝",
+    "category": "山城交通",
+    "minutes": 30,
+    "tip": "去观景平台，等一列单轨穿楼而过。"
+  },
+  {
+    "id": "trail",
+    "name": "山城步道",
+    "category": "街巷漫步",
+    "minutes": 75,
+    "tip": "沿石梯慢慢走，透过老城墙看长江。"
+  },
+  {
+    "id": "cable",
+    "name": "长江索道",
+    "category": "山城交通",
+    "minutes": 45,
+    "tip": "从新华路出发，换个角度看两岸楼群。"
+  },
+  {
+    "id": "lane",
+    "name": "龙门浩老街",
+    "category": "街巷漫步",
+    "minutes": 60,
+    "tip": "在青砖小路上散步，找一处看桥的露台。"
+  },
+  {
+    "id": "quay",
+    "name": "朝天门",
+    "category": "两江夜色",
+    "minutes": 40,
+    "tip": "傍晚到江边，看嘉陵江汇入长江。"
+  },
+  {
+    "id": "hongya",
+    "name": "洪崖洞",
+    "category": "两江夜色",
+    "minutes": 60,
+    "tip": "入夜后从江边回望层层亮起的吊脚楼。"
+  }
+]
