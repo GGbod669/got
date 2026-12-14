@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>got · 文件预览</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#2854db" />
+        <path
+          d="M8 10l6 6-6 6m9-1h7"
+          stroke="white"
+          stroke-width="2.8"
+          fill="none"
+        />
+      </svg>
+      <b>got</b><span class="slash">/</span>文件预览
+      <button id="add"><span aria-hidden="true">＋</span> 打开文件</button>
+      <input type="file" id="pick" hidden multiple />
+    </header>
+    <main>
+      <aside>
+        <h2>打开的文件</h2>
+        <nav aria-label="文件列表"></nav>
+        <p>
+          把文件拖到窗口即可预览。文件只在浏览器中读取，刷新页面会清空列表。
+        </p>
+      </aside>
+      <section>
+        <div class="toolbar">
+          <strong id="name"></strong>
+          <small id="size"></small>
+          <button id="toggle" hidden>查看源码</button>
+        </div>
+        <div id="view" aria-live="polite"></div>
+      </section>
+    </main>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>

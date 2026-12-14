@@ -1,0 +1,23 @@
+{
+  "name": "got · Python / Node.js / C++",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "vscode",
+  "postCreateCommand": "npm run setup",
+  "waitFor": "postCreateCommand",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "文件与网页预览", "onAutoForward": "notify" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "charliermarsh.ruff",
+        "ms-vscode.cpptools",
+        "esbenp.prettier-vscode",
+        "EditorConfig.EditorConfig",
+        "tomoki1207.pdf"
+      ]
+    }
+  }
+}

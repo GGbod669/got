@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "charliermarsh.ruff",
+    "ms-vscode.cpptools",
+    "esbenp.prettier-vscode",
+    "EditorConfig.EditorConfig",
+    "tomoki1207.pdf"
+  ]
+}

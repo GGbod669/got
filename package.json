@@ -1,0 +1,20 @@
+{
+  "name": "got-workspace",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "setup": "python3 -m venv .venv && npm ci",
+    "dev": "vite",
+    "check": "tsc --noEmit && node --check examples/hello.js && python3 -m py_compile examples/hello.py",
+    "build": "tsc --noEmit && vite build",
+    "format": "prettier --write preview/index.html preview/main.ts preview/style.css examples/hello.js vite.config.mjs"
+  },
+  "devDependencies": {
+    "dompurify": "3.5.1",
+    "marked": "18.4.1",
+    "prettier": "3.10.3",
+    "typescript": "7.0.2",
+    "vite": "8.4.3"
+  }
+}
