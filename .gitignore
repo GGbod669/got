@@ -1,0 +1,32 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# JavaScript and build products
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+*.o
+*.obj
+*.exe
+a.out
+
+# Local preview files
+/preview/local/*
+!/preview/local/.gitkeep
